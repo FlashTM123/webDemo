@@ -1,0 +1,40 @@
+@page "/majors"
+@using webDemo.Service
+@using webDemo.Model
+
+@inject IMajorService MajorService
+<h3>Majors</h3>
+
+@if (majors != null)
+{
+    <table class="table table-striped m-4">
+        <thead>
+            <tr>
+                <td>Id</td>
+                <td>Name</td>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var major in majors)
+            {
+                <tr>
+                    <td>@major.Id</td>
+                    <td>@major.Name</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+@code {
+    private List<Major>? majors;
+  
+   protected override async Task OnInitializedAsync()
+    {
+        await LoadMajors();
+    }
+
+    protected async Task LoadMajors()
+    {
+        majors = await MajorService.GetAllMajorAsync();
+    }
+}

@@ -26,8 +26,16 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBcHAucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/blazerWeb/webDemo/webDemo/Components/Pages/Categories.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDYXRlZ29yaWVzLnJhem9y
+[D:/blazerWeb/webDemo/webDemo/Components/Pages/Category/Categories.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDYXRlZ29yeVxDYXRlZ29yaWVzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blazerWeb/webDemo/webDemo/Components/Pages/Category/Create.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDYXRlZ29yeVxDcmVhdGUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blazerWeb/webDemo/webDemo/Components/Pages/Category/Edit.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDYXRlZ29yeVxFZGl0LnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
 [D:/blazerWeb/webDemo/webDemo/Components/Pages/Counter.razor]
@@ -40,6 +48,10 @@ build_metadata.AdditionalFiles.CssScope =
 
 [D:/blazerWeb/webDemo/webDemo/Components/Pages/Home.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xIb21lLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blazerWeb/webDemo/webDemo/Components/Pages/Majors.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xNYWpvcnMucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
 [D:/blazerWeb/webDemo/webDemo/Components/Pages/NotFound.razor]

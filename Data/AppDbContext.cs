@@ -11,4 +11,5 @@ public class AppDbContext : DbContext
     }
     
     public DbSet<Category> categories { get; set; }
+    public DbSet<Major> majors { get; set; }
 }

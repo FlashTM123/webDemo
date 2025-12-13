@@ -1,0 +1,32 @@
+@page "/Categories/create"
+@rendermode InteractiveServer
+@using demoWeb.Services
+@using webDemo.Service
+@using webDemo.Model
+@inject ICategoryService CategoryService
+<h3>Create</h3>
+
+<EditForm Model="category" FormName="createCategory" OnValidSubmit="SaveCategory">
+    <DataAnnotationsValidator />
+    <div class="form-group">
+        <label>Name</label>
+        <InputText @bind-Value="category.Name"/>
+        <ValidationMessage For="() => category.Name"/>
+    </div>
+    <div class="form-group">
+        <button type="submit" class="btn btn-outline-primary">
+            Create
+        </button>
+    </div>
+</EditForm>
+
+@code {
+    public Category category = new Category();
+    [Inject] private NavigationManager Navigation { get; set; }
+
+    public async Task SaveCategory()
+    {
+        await CategoryService.CreateCategoryAsync(category);
+        Navigation.NavigateTo("/Categories", true);
+    }
+}

@@ -1,12 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Threading.Tasks;
-using Microsoft.EntityFrameworkCore;
-using webDemo.Data;
+﻿﻿using webDemo.Data;
 using webDemo.Model;
+using Microsoft.EntityFrameworkCore;
+using demoWeb.Services;
 
 namespace webDemo.Service;
-
 public class CategoryService : ICategoryService
 {
     private readonly AppDbContext _context;
@@ -15,28 +12,36 @@ public class CategoryService : ICategoryService
     {
         _context = context;
     }
+    
     public async Task<List<Category>> GetAllCategoryAsync()
     {
         return await _context.categories.ToListAsync();
     }
 
-    public Task<Category?> GetCategoryByIdAsync(int id)
+    public async Task<Category?> GetCategoryByIdAsync(int Id)
     {
-        throw new NotImplementedException();
+        return await _context.categories.FindAsync(Id);
     }
 
-    public Task<Category> CreateCategoryAsync(Category category)
+    public async Task CreateCategoryAsync(Category category)
     {
-        throw new NotImplementedException();
+        _context.categories.Add(category);
+        await _context.SaveChangesAsync();
     }
 
-    public Task UpdateCategoryAsync(Category category)
+    public async Task UpdateCategoryAsync(Category category)
     {
-        throw new NotImplementedException();
+        _context.categories.Update(category);
+        await _context.SaveChangesAsync();
     }
 
-    public Task DeleteCategoryAsync(int Id)
+    public async Task DeleteCategoryAsync(int Id)
     {
-        throw new NotImplementedException();
+        var category = await _context.categories.FindAsync(Id);
+        if (category != null)
+        {
+            _context.categories.Remove(category);
+            await _context.SaveChangesAsync();
+        }
     }
 }

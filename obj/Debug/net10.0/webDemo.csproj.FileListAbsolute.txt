@@ -106,3 +106,4 @@ D:\blazerWeb\webDemo\webDemo\obj\Debug\net10.0\refint\webDemo.dll
 D:\blazerWeb\webDemo\webDemo\obj\Debug\net10.0\webDemo.pdb
 D:\blazerWeb\webDemo\webDemo\obj\Debug\net10.0\webDemo.genruntimeconfig.cache
 D:\blazerWeb\webDemo\webDemo\obj\Debug\net10.0\ref\webDemo.dll
+D:\blazerWeb\webDemo\webDemo\obj\Debug\net10.0\webDemo.sourcelink.json
