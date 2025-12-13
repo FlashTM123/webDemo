@@ -1,7 +1,7 @@
 ﻿﻿using webDemo.Data;
 using webDemo.Model;
 using Microsoft.EntityFrameworkCore;
-using demoWeb.Services;
+
 
 namespace webDemo.Service;
 public class CategoryService : ICategoryService

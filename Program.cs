@@ -6,7 +6,7 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using webDemo.Service;
-using demoWeb.Services;
+
 
 var builder = WebApplication.CreateBuilder(args);
 //Khai bao ket noi

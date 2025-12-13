@@ -1,7 +1,7 @@
 ﻿
 using webDemo.Model;
 
-namespace demoWeb.Services;
+namespace webDemo.Service;
 
 public interface ICategoryService
 {
